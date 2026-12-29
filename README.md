@@ -227,6 +227,8 @@ This is a list of free applications which can be hosted locally  in Docker conta
  is a self-hosted, self-contained Rickroll container
 - [Minecraft Server](https://hub.docker.com/r/itzg/minecraft-server)
  enables deployment of a minecraft server with automatic version management. It also supports mods and other server customizations. [Docs](https://github.com/itzg/docker-minecraft-server#readme) 
+- [Vestigo](https://github.com/cmgfender/playtracker)
+ is a self-hosted game tracker. It keeps play time, sessions and achievements from Steam, Xbox, PlayStation, Nintendo and more in one place.
 
 
 **[`^        back to top        ^`](#dockerholics-application-list)**
